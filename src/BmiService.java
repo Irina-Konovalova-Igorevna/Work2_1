@@ -1,5 +1,13 @@
 public class BmiService {
-    public double calculate(double rost, int massa) {
-        return massa / rost / rost;
+    private double height;
+    private double weight;
+
+    public BmiService(double height, double weight) {
+        this.height = height;
+        this.weight = weight;
+    }
+
+    public double calculate() {
+        return weight / height / height;
     }
 }

@@ -1,9 +1,9 @@
 public class Main {
     public static void main(String[] args) {
-        BmiService service = new BmiService();
-        double rost = 1.87;
-        int massa = 98;
-        double index = service.calculate(rost, massa);
+        double height = 1.87;
+        int weight = 98;
+        BmiService service = new BmiService(weight, height);
+        double index = service.calculate();
         System.out.println("Индекс массы тела = " + (int) index);
     }
 }

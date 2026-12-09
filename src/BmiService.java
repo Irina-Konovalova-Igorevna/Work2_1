@@ -1,13 +1,6 @@
 public class BmiService {
-    private double height;
-    private double weight;
 
-    public BmiService(double height, double weight) {
-        this.height = height;
-        this.weight = weight;
-    }
-
-    public double calculate() {
+    public double calculate(double height, double weight) {
         return weight / height / height;
     }
 }
